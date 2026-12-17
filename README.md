@@ -9,9 +9,9 @@ The COMMAND app is the companion app for your SpaceDrum.
 | Computer | File |
 |---|---|
 | Mac (Apple Silicon and Intel) | the `.dmg` on the latest release |
-| Linux (Raspberry Pi and other Debian computers) | the `.deb` or `.tar.gz` on the latest release |
+| Windows (64-bit) | the `.exe` on the COMMAND release |
 
-Open the [latest release](../../releases/latest) and download the file for your computer.
+Open [ALAN Downloads](https://downloads.alaninstruments.com/) and choose Windows or Mac. The website selects the latest approved installer for each platform.
 
 ## SpaceDrum software updates
 
@@ -31,3 +31,10 @@ Each release lists a checksum for every file. On a Mac or Linux computer run `sh
 ## Help
 
 Questions or problems: info@alaninstruments.com
+
+## Publishing and agent handoff
+
+- [Publishing contract](docs/PUBLISHING.md): how approved installer uploads reach the website.
+- [Manual agent handoff](docs/MANUAL-AGENT-HANDOFF.md): how to publish an updated manual PDF so it appears on Downloads.
+
+Use GitHub Releases for customer files. Editing this README alone does not update the website catalog. No new repository is needed.
