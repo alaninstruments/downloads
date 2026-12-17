@@ -11,7 +11,7 @@ The site requests the public GitHub Releases API and refreshes on a five-minute 
 
 ## COMMAND uploads
 
-The customer UI is being simplified to Windows and macOS only in customer-portal PR #3. Linux files in historical releases remain preserved; the simplified UI does not list them. Until that PR is approved and deployed, production retains the old layout and historical Linux listings.
+The customer UI was simplified to Windows and macOS only in customer-portal PR #3, merged and deployed with explicit owner approval on December 17, 2026. Linux files in historical releases remain preserved; the live customer UI does not list them. Production source: 2e50f0e1e43a1e4b62048f0849fc34e81fc39c7e; Cloudflare deployment 9559230d-4349-4a80-a046-04d6bcb30154. Windows, Mac and manual links were verified on the public hostname.
 
 For a future stable version such as 1.0.1 (example, not an approval):
 
@@ -33,6 +33,10 @@ Per-platform releases command-windows-v1.0.1 and command-mac-v1.0.1 are also sup
 6. Verify https://api.github.com/repos/alaninstruments/downloads/releases?per_page=100&page=1 and the live Downloads page after cache expiry. Check the selected version for each platform and the exact link. Do not publish another copy just because a browser has an old cache.
 
 Label changes control catalog visibility; they do not revoke a publicly shared direct download URL. Do not use firmware or authentication changes to troubleshoot an installer listing.
+
+## COMMAND images
+
+See [COMMAND-IMAGES.md](COMMAND-IMAGES.md) for optional screenshot requirements, real paths and the difference between release-note images and the static website image slot.
 
 ## Manual updates
 

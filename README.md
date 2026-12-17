@@ -32,9 +32,14 @@ Each release lists a checksum for every file. On a Mac or Linux computer run `sh
 
 Questions or problems: info@alaninstruments.com
 
+## Manual
+
+[Download the manual PDF](https://downloads.alaninstruments.com/#documentation) · [Manual versions and changes](docs/MANUAL-CHANGELOG.md)
+
 ## Publishing and agent handoff
 
 - [Publishing contract](docs/PUBLISHING.md): how approved installer uploads reach the website.
+- [COMMAND image instructions](docs/COMMAND-IMAGES.md): how approved screenshots are added to release notes or the website.
 - [Manual agent handoff](docs/MANUAL-AGENT-HANDOFF.md): how to publish an updated manual PDF so it appears on Downloads.
 
 Use GitHub Releases for customer files. Editing this README alone does not update the website catalog. No new repository is needed.

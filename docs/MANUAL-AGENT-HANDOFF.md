@@ -4,6 +4,10 @@
 
 Publish an approved, versioned owner’s manual PDF as a GitHub Release asset in alaninstruments/downloads. The website reads the Releases API; it does not read this Markdown as runtime configuration. This guide is the shared publishing contract for the manual agent. No new repository is needed.
 
+## Version and content-change history
+
+Keep the manual edition number visible on the customer download row. For each approved new PDF, update [MANUAL-CHANGELOG.md](MANUAL-CHANGELOG.md) with the actual additions/corrections, publication date, exact version, verified coverage and release/PDF link. Compare against the previous approved edition; do not substitute website changes for manual content changes. The website offers a Manual changes link without expanding a long changelog inline.
+
 ## Before preparing a release
 
 Read AGENTS.md, README.md and PUBLISHING.md. Confirm the final manual edition, actual instrument/software coverage and public-distribution approval with the owner. Generate the PDF from the authoritative manual source, inspect the PDF contents and links, then independently hash the final bytes. Never treat an edition stamp or a successful PDF build as approval to publish.
@@ -49,10 +53,10 @@ The accepted document types are Owners-Manual, Quick-Start, Setup-Guide and MIDI
 4. Check the public API, then the Manual section on https://downloads.alaninstruments.com/ after up to five minutes. A fresh browser profile avoids an existing catalog cache. Confirm the button targets the new PDF and the downloaded bytes match the approved hash.
 5. Report the release URL, PDF URL, version, coverage, approval, SHA-256 and live website result to the owner. If blocked, report the exact missing approval or invalid field rather than weakening validation.
 
-## Website behavior and pending dependency
+## Deployed website behavior
 
-The current production website already recognizes properly formatted approved documentation releases without a site build. The customer-portal PR #3 update improves the manual section: a stable approved English owner’s manual at the same or newer version replaces the bundled fallback, avoiding two current manuals. That code improvement is pending PR review and explicit deployment; until then the new PDF may appear alongside the bundled manual. No manual has been published by this handoff.
+The production website recognizes properly formatted approved documentation releases without a site build. Customer-portal PR #3 was merged and deployed with explicit owner approval on December 17, 2026. Its manual section now replaces the bundled fallback when a stable approved English owner’s manual at the same or newer version exists, avoiding two current manuals. Production source: 2e50f0e1e43a1e4b62048f0849fc34e81fc39c7e; deployment 9559230d-4349-4a80-a046-04d6bcb30154. No new manual has been published by this handoff.
 
-After that deployment, a newer approved manual is selected from GitHub automatically. Prereleases, unapproved PDFs and malformed metadata do not replace the bundled current manual. On an API failure, the existing bundled PDF remains available. Ordinary publication requires no change to Cloudflare, frontend code or the bundled manual source.
+A newer approved manual is selected from GitHub automatically. Prereleases, unapproved PDFs and malformed metadata do not replace the bundled current manual. On an API failure, the existing bundled PDF remains available. Ordinary publication requires no change to Cloudflare, frontend code or the bundled manual source.
 
 If the expected PDF is absent, check draft/prerelease status, exact tag and filename, customer-download label, valid metadata, direct GitHub asset URL, digest and API rate-limit response. New metadata should appear after the five-minute cache expires. Do not move the PDF to website assets or modify compatibility/security rules as a workaround.
