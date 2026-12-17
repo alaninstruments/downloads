@@ -34,6 +34,10 @@ Per-platform releases command-windows-v1.0.1 and command-mac-v1.0.1 are also sup
 
 Label changes control catalog visibility; they do not revoke a publicly shared direct download URL. Do not use firmware or authentication changes to troubleshoot an installer listing.
 
+## COMMAND images
+
+See [COMMAND-IMAGES.md](COMMAND-IMAGES.md) for optional screenshot requirements, real paths and the difference between release-note images and the static website image slot.
+
 ## Manual updates
 
 Follow [MANUAL-AGENT-HANDOFF.md](MANUAL-AGENT-HANDOFF.md). It defines the versioned PDF filename and required release-body metadata. Future approved manuals use the same API and refresh path as installers.

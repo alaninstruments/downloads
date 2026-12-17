@@ -4,6 +4,10 @@
 
 Publish an approved, versioned owner’s manual PDF as a GitHub Release asset in alaninstruments/downloads. The website reads the Releases API; it does not read this Markdown as runtime configuration. This guide is the shared publishing contract for the manual agent. No new repository is needed.
 
+## Version and content-change history
+
+Keep the manual edition number visible on the customer download row. For each approved new PDF, update [MANUAL-CHANGELOG.md](MANUAL-CHANGELOG.md) with the actual additions/corrections, publication date, exact version, verified coverage and release/PDF link. Compare against the previous approved edition; do not substitute website changes for manual content changes. The website offers a Manual changes link without expanding a long changelog inline.
+
 ## Before preparing a release
 
 Read AGENTS.md, README.md and PUBLISHING.md. Confirm the final manual edition, actual instrument/software coverage and public-distribution approval with the owner. Generate the PDF from the authoritative manual source, inspect the PDF contents and links, then independently hash the final bytes. Never treat an edition stamp or a successful PDF build as approval to publish.
