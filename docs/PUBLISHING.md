@@ -11,7 +11,7 @@ The site requests the public GitHub Releases API and refreshes on a five-minute 
 
 ## COMMAND uploads
 
-The customer UI is being simplified to Windows and macOS only in customer-portal PR #3. Linux files in historical releases remain preserved; the simplified UI does not list them. Until that PR is approved and deployed, production retains the old layout and historical Linux listings.
+The customer UI was simplified to Windows and macOS only in customer-portal PR #3, merged and deployed with explicit owner approval on December 17, 2026. Linux files in historical releases remain preserved; the live customer UI does not list them. Production source: 2e50f0e1e43a1e4b62048f0849fc34e81fc39c7e; Cloudflare deployment 9559230d-4349-4a80-a046-04d6bcb30154. Windows, Mac and manual links were verified on the public hostname.
 
 For a future stable version such as 1.0.1 (example, not an approval):
 
